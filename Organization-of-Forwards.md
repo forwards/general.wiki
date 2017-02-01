@@ -6,6 +6,7 @@ Invitations have been sent out to new members, this page will record the latest 
 
 - Jenny Bryan
 - Di Cook
+- Jasmine Dumas 
 - Julie Josse
 - Oliver Keyes
 - Michael Lawrence
@@ -13,12 +14,12 @@ Invitations have been sent out to new members, this page will record the latest 
 - Carolin Strobl
 - Heather Turner
 
-## Social Media
+## Community 
 
-Posting to Twitter and/or Facebook, soliciting blog posts and publishing them, maintaining website, e.g. Home and About pages, monitoring Forwards email.
+General outreach to help people from under-represented groups get into R and develop as useRs, e.g. mentoring, joint efforts with RUGs/R-ladies or other tech groups, etc.
 
- - Kevin O'Brien (Leader)
- - Jenny Bryan
+ - Jasmine Dumas 
+ - Kevin O'Brien
  - Alicia Oshlack
 
 ## Conferences
@@ -27,7 +28,34 @@ Focus on R Foundation conferences, but input to others as opportunity arises; ru
 
  - Julie Josse (Leader)
  - Heather Turner (Leader)
+ - Jasmine Dumas 
  - Oliver Keyes
+
+## Diversity monitoring 
+
+Maintaining Data page on website and packaging up data and tools, e.g. anonymised results from surveys, demographic data collected by conference organisers, data harvested from other sources and analysed for approximate women:men ratio.
+
+ - Di Cook (Leader)
+ - Jasmine Dumas (Leader)
+ - Maëlle Salmon
+ - Heather Turner
+
+## On-ramps to becoming a developR 
+
+For example, encouraging good practice on GitHub to make it easier for newcomers to contribute, guidance on how to contribute to core R/Bioconductor, marketing package development to women.
+
+ - Jenny Bryan (Leader)
+ - Michael Lawrence (Leader)
+ - Carolin Strobl
+ - Charlotte Wickham
+
+## Social Media
+
+Posting to Twitter and/or Facebook, soliciting blog posts and publishing them, maintaining website, e.g. Home and About pages, monitoring Forwards email.
+
+ - Kevin O'Brien (Leader)
+ - Jenny Bryan
+ - Alicia Oshlack
 
 ## Surveys
 
@@ -41,14 +69,6 @@ Running and analysing surveys such as the one run at useR! 2016.
  - Julie Josse
  - Heather Turner
 
-## Diversity monitoring 
-
-Maintaining Data page on website and packaging up data and tools, e.g. anonymised results from surveys, demographic data collected by conference organisers, data harvested from other sources and analysed for approximate women:men ratio.
-
- - Di Cook (Leader)
- - Maëlle Salmon
- - Heather Turner
-
 ## Teaching 
 
 Methodology and materials designed for under-represented groups, workshops targeted at under-represented groups, particularly women and girls.
@@ -56,19 +76,3 @@ Methodology and materials designed for under-represented groups, workshops targe
  - Di Cook (Leader)
  - Jenny Bryan
  - Hadley Wickham
-
-## Community 
-
-General outreach to help people from under-represented groups get into R and develop as useRs, e.g. mentoring, joint efforts with RUGs/R-ladies or other tech groups, etc.
-
- - Kevin O'Brien
- - Alicia Oshlack
-
-## On-ramps to becoming a developR 
-
-For example, encouraging good practice on GitHub to make it easier for newcomers to contribute, guidance on how to contribute to core R/Bioconductor, marketing package development to women.
-
- - Jenny Bryan (Leader)
- - Michael Lawrence (Leader)
- - Carolin Strobl
- - Charlotte Wickham
