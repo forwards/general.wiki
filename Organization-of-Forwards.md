@@ -7,6 +7,7 @@ Invitations have been sent out to new members, this page will record the latest 
 - Jenny Bryan
 - Di Cook
 - Jasmine Dumas 
+- Isabella Gollini
 - Julie Josse
 - Oliver Keyes
 - Michael Lawrence
@@ -74,5 +75,6 @@ Running and analysing surveys such as the one run at useR! 2016.
 Methodology and materials designed for under-represented groups, workshops targeted at under-represented groups, particularly women and girls.
 
  - Di Cook (Leader)
+ - Isabella Gollini (Leader)
  - Jenny Bryan
  - Hadley Wickham
