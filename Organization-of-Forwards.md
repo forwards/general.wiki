@@ -8,6 +8,7 @@ Invitations have been sent out to new members, this page will record the latest 
 - Di Cook
 - Jasmine Dumas 
 - Isabella Gollini
+- Gina Griffin
 - Julie Josse
 - Oliver Keyes
 - Michael Lawrence
@@ -19,6 +20,7 @@ Invitations have been sent out to new members, this page will record the latest 
 
 General outreach to help people from under-represented groups get into R and develop as useRs, e.g. mentoring, joint efforts with RUGs/R-ladies or other tech groups, etc.
 
+ - Gina Griffin (Leader)
  - Jasmine Dumas 
  - Kevin O'Brien
  - Alicia Oshlack
@@ -30,6 +32,7 @@ Focus on R Foundation conferences, but input to others as opportunity arises; ru
  - Julie Josse (Leader)
  - Heather Turner (Leader)
  - Jasmine Dumas 
+ - Gina Griffin
  - Oliver Keyes
 
 ## Diversity monitoring 
