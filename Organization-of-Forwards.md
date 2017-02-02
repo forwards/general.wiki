@@ -80,5 +80,6 @@ Methodology and materials designed for under-represented groups, workshops targe
  - Di Cook (Leader)
  - Isabella Gollini (Leader)
  - Jenny Bryan
+ - Andrea Foulkes
  - Joyce Robbins
  - Hadley Wickham
