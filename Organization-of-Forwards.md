@@ -7,6 +7,7 @@ Invitations have been sent out to new members, this page will record the latest 
 - Jenny Bryan
 - Di Cook
 - Jasmine Dumas 
+- Jonathan Godfrey
 - Isabella Gollini
 - Gina Griffin
 - Julie Josse
@@ -32,6 +33,7 @@ Focus on R Foundation conferences, but input to others as opportunity arises; ru
  - Julie Josse (Leader)
  - Heather Turner (Leader)
  - Jasmine Dumas 
+ - Jonathan Godfrey
  - Gina Griffin
  - Oliver Keyes
 
@@ -70,6 +72,7 @@ Running and analysing surveys such as the one run at useR! 2016.
  - Stella Bollmann
  - Rudolf Debelak
  - John Fox
+ - Jonathan Godfrey
  - Julie Josse
  - Heather Turner
 
@@ -81,5 +84,6 @@ Methodology and materials designed for under-represented groups, workshops targe
  - Isabella Gollini (Leader)
  - Jenny Bryan
  - Andrea Foulkes
+ - Jonathan Godfrey
  - Joyce Robbins
  - Hadley Wickham
