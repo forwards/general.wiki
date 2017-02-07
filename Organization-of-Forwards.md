@@ -36,6 +36,7 @@ Focus on R Foundation conferences, but input to others as opportunity arises; ru
  - Jonathan Godfrey
  - Gina Griffin
  - Oliver Keyes
+ - Gina Merchant
 
 ## Diversity monitoring 
 
@@ -61,6 +62,7 @@ Posting to Twitter and/or Facebook, soliciting blog posts and publishing them, m
 
  - Kevin O'Brien (Leader)
  - Jenny Bryan
+ - Gina Merchant
  - Alicia Oshlack
 
 ## Surveys
