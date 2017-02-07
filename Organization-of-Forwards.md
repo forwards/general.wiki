@@ -14,6 +14,7 @@ Invitations have been sent out to new members, this page will record the latest 
 - Oliver Keyes
 - Michael Lawrence
 - Kevin O'Brien
+- Tracy Shen
 - Carolin Strobl
 - Heather Turner
 
@@ -61,6 +62,7 @@ For example, encouraging good practice on GitHub to make it easier for newcomers
 Posting to Twitter and/or Facebook, soliciting blog posts and publishing them, maintaining website, e.g. Home and About pages, monitoring Forwards email.
 
  - Kevin O'Brien (Leader)
+ - Tracy Shen (Leader)
  - Jenny Bryan
  - Gina Merchant
  - Alicia Oshlack
