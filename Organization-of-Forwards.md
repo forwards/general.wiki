@@ -26,6 +26,7 @@ General outreach to help people from under-represented groups get into R and dev
  - Jasmine Dumas 
  - Kevin O'Brien
  - Alicia Oshlack
+ - Yizhe Xu
 
 ## Conferences
 
