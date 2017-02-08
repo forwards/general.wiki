@@ -10,6 +10,7 @@ Invitations have been sent out to new members, this page will record the latest 
 - Jonathan Godfrey
 - Isabella Gollini
 - Gina Griffin
+- Madlene Hamilton
 - Julie Josse
 - Oliver Keyes
 - Michael Lawrence
@@ -72,6 +73,7 @@ Posting to Twitter and/or Facebook, soliciting blog posts and publishing them, m
 
 Running and analysing surveys such as the one run at useR! 2016.
 
+ - Madlene Hamilton (Leader)
  - Oliver Keyes (Leader)
  - Carolin Strobl (Leader)
  - Stella Bollmann
