@@ -26,6 +26,7 @@ General outreach to help people from under-represented groups get into R and dev
  - Gina Griffin (Leader)
  - Jasmine Dumas 
  - Kevin O'Brien
+ - Ileena Mitra
  - Alicia Oshlack
  - Yizhe Xu
 
