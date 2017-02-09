@@ -16,6 +16,7 @@ Invitations have been sent out to new members, this page will record the latest 
 - Michael Lawrence
 - Kevin O'Brien
 - Tracy Shen
+- David Smith
 - Carolin Strobl
 - Heather Turner
 
@@ -24,8 +25,8 @@ Invitations have been sent out to new members, this page will record the latest 
 General outreach to help people from under-represented groups get into R and develop as useRs, e.g. mentoring, joint efforts with RUGs/R-ladies or other tech groups, etc.
 
  - Gina Griffin (Leader)
+ - Kevin O'Brien (Leader)
  - Jasmine Dumas 
- - Kevin O'Brien
  - Ileena Mitra
  - Alicia Oshlack
  - Yizhe Xu
@@ -64,10 +65,11 @@ For example, encouraging good practice on GitHub to make it easier for newcomers
 
 Posting to Twitter and/or Facebook, soliciting blog posts and publishing them, maintaining website, e.g. Home and About pages, monitoring Forwards email.
 
- - Kevin O'Brien (Leader)
+ - David Smith (Leader)
  - Tracy Shen (Leader)
  - Jenny Bryan
  - Gina Merchant
+ - Kevin O'Brien
  - Alicia Oshlack
 
 ## Surveys
