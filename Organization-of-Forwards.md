@@ -30,6 +30,7 @@ General outreach to help people from under-represented groups get into R and dev
  - Joslynn Lee
  - Ileena Mitra
  - Alicia Oshlack
+ - Noa Tamir
  - Yizhe Xu
 
 ## Conferences
