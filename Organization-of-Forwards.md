@@ -18,7 +18,7 @@ Invitations have been sent out to new members, this page will record the latest 
 - Tracy Shen
 - David Smith
 - Carolin Strobl
-- Heather Turner
+- Heather Turner (Chair)
 
 ## Community 
 
