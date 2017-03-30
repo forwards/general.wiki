@@ -12,7 +12,6 @@ Invitations have been sent out to new members, this page will record the latest 
 - Gina Griffin
 - Madlene Hamilton
 - Julie Josse
-- Oliver Keyes
 - Michael Lawrence
 - Kevin O'Brien
 - Tracy Shen
@@ -42,17 +41,7 @@ Focus on R Foundation conferences, but input to others as opportunity arises; ru
  - Jasmine Dumas 
  - Jonathan Godfrey
  - Gina Griffin
- - Oliver Keyes
  - Gina Merchant
-
-## Diversity monitoring 
-
-Maintaining Data page on website and packaging up data and tools, e.g. anonymised results from surveys, demographic data collected by conference organisers, data harvested from other sources and analysed for approximate women:men ratio.
-
- - Di Cook (Leader)
- - Jasmine Dumas (Leader)
- - Maëlle Salmon
- - Heather Turner
 
 ## On-ramps to becoming a developR 
 
@@ -76,16 +65,17 @@ Posting to Twitter and/or Facebook, soliciting blog posts and publishing them, m
 
 ## Surveys
 
-Running and analysing surveys such as the one run at useR! 2016.
+Running and analysing surveys such as the one run at useR! 2016. Maintaining Data page on website and packaging up data and tools, e.g. anonymised results from surveys, tools to produce standard summaries from survey results for Data page.
 
+ - Jasmine Dumas (Leader)
  - Madlene Hamilton (Leader)
- - Oliver Keyes (Leader)
  - Carolin Strobl (Leader)
  - Stella Bollmann
  - Rudolf Debelak
  - John Fox
  - Jonathan Godfrey
  - Julie Josse
+ - Maëlle Salmon
  - Heather Turner
 
 ## Teaching 
