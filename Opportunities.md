@@ -10,12 +10,24 @@ It will be updated periodically, and best efforts will be made to provide notifi
 
 Thanks.
 
-## Volunteer to Teach Code
+## Volunteer
+**[Out in Tech - Digital Corps](http://www.outintech.com/digitalcorps/) - USA**
+The Out in Tech Digital Corps aims to provide web services to activists around the world. By creating a digital platform, Out in Tech volunteers will enable these unsung heroes to share information with their members, archive important documents, fundraise, and generally raise awareness on LGBTQ+ rights in their home countries.
 
 
 
 
 ## Conferences, Talks, and all Manner of Gatherings
+**[Lesbians Who Tech + Allies New York Summit](https://lesbianswhotech.org/newyork2017/#about) - Sep 7th-9th, 2017 - USA**
+Will bring together over 2,000 lesbians, queer women + allies across all areas of technology. Topics include: Mobile, Cybersecurity, Big Data, Health Tech, Fin Tech, Software Engineering, Inclusion, Design, Space Tech & Science, and more. 
+* TED Style Talks
+* Ignite Talks
+* Speed Mentoring
+* Recruiting Zone
+* Workshops
+* Tech Demos
+* Recruiting & Retention Sessions
+
 **[American Indian Science and Engineering Society (AISES) 2017 National Conference](http://conference.aises.org/) - USA
 September 21, 2017 to September 23, 2017.**
 
