@@ -6,6 +6,7 @@ Invitations have been sent out to new members, this page will record the latest 
 
 - Jenny Bryan
 - Di Cook
+- Emily Dodwell
 - Jasmine Dumas 
 - Jonathan Godfrey
 - Isabella Gollini
@@ -62,6 +63,7 @@ Posting to Twitter and/or Facebook, soliciting blog posts and publishing them, m
  - Gina Merchant
  - Kevin O'Brien
  - Alicia Oshlack
+ - Wenfeng Qin
 
 ## Surveys
 
@@ -85,6 +87,7 @@ Methodology and materials designed for under-represented groups, workshops targe
  - Di Cook (Leader)
  - Isabella Gollini (Leader)
  - Jenny Bryan
+ - Emily Dodwell
  - Andrea Foulkes
  - Jonathan Godfrey
  - Joyce Robbins
