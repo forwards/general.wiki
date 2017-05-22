@@ -61,7 +61,6 @@ Posting to Twitter and/or Facebook, soliciting blog posts and publishing them, m
  - Tracy Shen (Leader)
  - Jenny Bryan
  - Gina Merchant
- - Kevin O'Brien
  - Alicia Oshlack
  - Wenfeng Qin
 
